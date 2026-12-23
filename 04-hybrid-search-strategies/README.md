@@ -1,8 +1,8 @@
-# Section 9 – Hybrid Search Strategies
+# Section 4 – Hybrid Search Strategies
 
 Learn how retrieval systems combine keyword matching, semantic relevance, and diversity to select better evidence for a RAG application.
 
-Start with the [embeddings lesson](../06-Vector-embedding-and-vector-databases/embedding.ipynb) and [advanced chunking](../08-advanced-chunking-and-preprocessing/semanti_chunking.ipynb) for a refresher on vectors, cosine similarity, and document boundaries.
+Start with the [embeddings lesson](../02-vector-embeddings-and-vector-databases/embedding.ipynb) and [advanced chunking](../03-advanced-chunking-and-preprocessing/semanti_chunking.ipynb) for a refresher on vectors, cosine similarity, and document boundaries.
 
 ## Learning path
 

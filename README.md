@@ -29,36 +29,36 @@ LangGraph extends this workflow with state, conditional routing, repeated retrie
 
 ## Learning roadmap
 
-Follow the sections in order if you are new to RAG. The numbering follows the existing course structure.
+Follow the sections in order if you are new to RAG. The sections are numbered in learning order.
 
 ### Foundations
 
 | Section | Topics |
 |---|---|
-| [05 · Data ingestion and parsing](05-DataIngestParsing/) | Documents, metadata, text, PDF, Word, CSV, Excel, JSON, SQL, and Markdown |
-| [06 · Embeddings and vector databases](06-Vector-embedding-and-vector-databases/) | Vectors, distance, cosine similarity, dot products, normalization, Hugging Face, OpenAI, FAISS, and Chroma |
-| [08 · Advanced chunking and preprocessing](08-advanced-chunking-and-preprocessing/) | Fixed-size, recursive, and semantic chunking, overlap, similarity thresholds, and retrieval comparisons |
+| [01 · Data ingestion and parsing](01-data-ingestion-and-parsing/) | Documents, metadata, text, PDF, Word, CSV, Excel, JSON, SQL, and Markdown |
+| [02 · Embeddings and vector databases](02-vector-embeddings-and-vector-databases/) | Vectors, distance, cosine similarity, dot products, normalization, Hugging Face, OpenAI, FAISS, and Chroma |
+| [03 · Advanced chunking and preprocessing](03-advanced-chunking-and-preprocessing/) | Fixed-size, recursive, and semantic chunking, overlap, similarity thresholds, and retrieval comparisons |
 
 ### Advanced retrieval
 
 | Section | Topics |
 |---|---|
-| [09 · Hybrid search strategies](09-hybrid-search-strategies/) | Dense and sparse search, reranking, and maximal marginal relevance (MMR) |
-| [10 · Query enhancement](10-query-enhancement/) | Query expansion, query decomposition, and hypothetical document embeddings (HyDE) |
-| [11 · Multimodal RAG](11-multiModal-multi-modal-rag/) | Retrieval and generation over PDF text and images |
+| [04 · Hybrid search strategies](04-hybrid-search-strategies/) | Dense and sparse search, reranking, and maximal marginal relevance (MMR) |
+| [05 · Query enhancement](05-query-enhancement/) | Query expansion, query decomposition, and hypothetical document embeddings (HyDE) |
+| [06 · Multimodal RAG](06-multimodal-rag/) | Retrieval and generation over PDF text and images |
 
 ### Agentic RAG with LangGraph
 
 | Section | Topics |
 |---|---|
-| [14 · Agent architecture](section-14-agents-architecture/) | ReAct, graph nodes, state, reducers, tools, and streaming |
-| [15 · Agentic RAG](Section-15-agentic-rag/) | Retriever tools, retrieval decisions, and ReAct workflows |
-| [16 · Autonomous RAG](section-16-autonomous-rag/) | Reasoning, self-reflection, query planning, iterative retrieval, and answer synthesis |
-| [17 · Multi-agent RAG](section-17-multi-agents-rags/) | Coordinating agents and specialized retrieval tools |
-| [18 · Corrective RAG (CRAG)](section-18-corrective-rag/) | Retrieval evaluation and corrective search |
-| [19 · Adaptive RAG](section-19-adaptive-rag/) | Routing queries to an appropriate retrieval strategy |
-| [20 · RAG with persistent memory](section-20-rag-with-persistant-memory/) | Maintaining conversation state across interactions |
-| [21 · Cache-Augmented Generation (CAG)](section-21-cache-rag/) | Reusing cached context for generation |
+| [07 · Agent architecture](07-agent-architecture/) | ReAct, graph nodes, state, reducers, tools, and streaming |
+| [08 · Agentic RAG](08-agentic-rag/) | Retriever tools, retrieval decisions, and ReAct workflows |
+| [09 · Autonomous RAG](09-autonomous-rag/) | Reasoning, self-reflection, query planning, iterative retrieval, and answer synthesis |
+| [10 · Multi-agent RAG](10-multi-agent-rag/) | Coordinating agents and specialized retrieval tools |
+| [11 · Corrective RAG (CRAG)](11-corrective-rag/) | Retrieval evaluation and corrective search |
+| [12 · Adaptive RAG](12-adaptive-rag/) | Routing queries to an appropriate retrieval strategy |
+| [13 · RAG with persistent memory](13-rag-with-persistent-memory/) | Maintaining conversation state across interactions |
+| [14 · Cache-Augmented Generation (CAG)](14-cache-augmented-generation/) | Reusing cached context for generation |
 
 ## Getting started
 
@@ -109,9 +109,9 @@ uv run --with jupyterlab jupyter lab
 
 If you are starting from scratch, begin with these three notebooks.
 
-1. [Data ingestion and text splitting](05-DataIngestParsing/1-dataingestion.ipynb)
-2. [Embeddings and vector search](06-Vector-embedding-and-vector-databases/embedding.ipynb)
-3. [Advanced chunking and preprocessing](08-advanced-chunking-and-preprocessing/semanti_chunking.ipynb)
+1. [Data ingestion and text splitting](01-data-ingestion-and-parsing/1-dataingestion.ipynb)
+2. [Embeddings and vector search](02-vector-embeddings-and-vector-databases/embedding.ipynb)
+3. [Advanced chunking and preprocessing](03-advanced-chunking-and-preprocessing/semanti_chunking.ipynb)
 
 Run cells from top to bottom. Some notebooks use relative paths for local sample files, so run them with their section folder as the working directory.
 

@@ -1,4 +1,4 @@
-# Section 8 – Advanced Chunking and Preprocessing
+# Section 3 – Advanced Chunking and Preprocessing
 
 Learn how document boundaries affect the context retrieved by a RAG application.
 
@@ -14,7 +14,7 @@ Open [the semantic chunking notebook](semanti_chunking.ipynb) and run its cells 
 6. Compare custom chunking with LangChain's SemanticChunker.
 7. Test the retrieved evidence using the same questions and embedding model.
 
-For an introduction to embeddings, geometry and similarity, review [section 6](../06-Vector-embedding-and-vector-databases/embedding.ipynb).
+For an introduction to embeddings, geometry and similarity, review [section 2](../02-vector-embeddings-and-vector-databases/embedding.ipynb).
 
 ## How semantic chunking works
 
