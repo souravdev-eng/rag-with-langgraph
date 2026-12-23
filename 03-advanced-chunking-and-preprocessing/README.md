@@ -34,7 +34,9 @@ flowchart TD
 
 A threshold controls where a chunk ends. For example, with a custom similarity threshold of 0.60, a pair scoring 0.82 stays together. A pair scoring 0.20 starts a new chunk.
 
-LangChain's SemanticChunker can embed a sentence with its neighbors and use a percentile of cosine **distances** to choose boundaries. Its percentile is a relative cutoff, whereas the custom implementation uses an absolute similarity score.
+LangChain's `SemanticChunker` identifies topic boundaries using embeddings. Its `buffer_size` controls how many sentences on each side contribute to the comparison. With a buffer of 0, it compares individual sentences. With a buffer of 1, it also considers one neighbor on either side if available.
+
+The notebook uses `breakpoint_threshold_type="percentile"` and `breakpoint_threshold_amount=75`, so distances above the 75th percentile mark new chunks. The custom implementation uses an absolute similarity score, while the percentile cutoff is calculated from the document's cosine distances.
 
 ## Compare the strategies
 
