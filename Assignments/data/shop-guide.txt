@@ -1,0 +1,8 @@
+Pickup
+Collect your order at the front desk. Show your order number to the cashier.
+
+Returns
+You can return headphones within 14 days. Bring the receipt and the original box.
+
+Delivery
+Home delivery takes three working days. Orders over $50 ship for free.

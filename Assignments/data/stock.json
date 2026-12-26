@@ -1,0 +1,16 @@
+{
+  "store": "PixelPort Central",
+  "available_units": {
+    "AV-11": 0,
+    "AV-12": 3,
+    "AV-13": 1,
+    "AV-14": 12,
+    "AU-21": 4,
+    "AU-22": 6,
+    "IN-31": 8,
+    "IN-32": 2,
+    "DS-41": 3,
+    "DS-42": 5,
+    "CB-51": 9
+  }
+}
