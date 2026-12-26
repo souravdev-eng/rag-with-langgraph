@@ -2,11 +2,11 @@
 
 This section follows the original bootcamp sequence, with additional learning notes, developer comments and retrieval comparisons.
 
-| Notebook | Learning goal |
-|---|---|
-| [1. Query expansion](1-query_expansion.ipynb) | Reformulate a query with relevant synonyms and compare results with the original question. |
-| [2. Query decomposition](2-query_decomposition.ipynb) | Split a complex question into self-contained sub-questions and retrieve evidence for each one. |
-| [3. HyDE](3-HyDE.ipynb) | Generate a hypothetical passage and use its embedding to retrieve real source passages, then use LangChain's HyDE wrapper and a custom prompt. |
+| Notebook | Learning goal | Visual notes |
+|---|---|---|
+| [1. Query expansion](1-query_expansion.ipynb) | Reformulate a query with relevant synonyms and compare results with the original question. | [Query drift](images/query-expansion.webp) |
+| [2. Query decomposition](2-query_decomposition.ipynb) | Split a complex question into self-contained sub-questions and retrieve evidence for each one. | [Three searches](images/query-decomposition.webp) |
+| [3. HyDE](3-HyDE.ipynb) | Generate a hypothetical passage and use its embedding to retrieve real source passages, then use LangChain's HyDE wrapper and a custom prompt. | [Finding the date](images/hyde.webp) |
 
 ## How to study
 
@@ -17,7 +17,7 @@ The notebooks use local Hugging Face embeddings with fixed example query transfo
 ## Compare the approaches
 
 | Technique | Retrieval query | When to try it |
-|---|---|---|
+|---|---|---|---|
 | Expansion | One reformulated question | The original query is short or expressed differently from the indexed passages. |
 | Decomposition | Multiple focused sub-questions | The question asks about several entities or aspects. |
 | HyDE | Embedding of a hypothetical passage | The question and the likely source text have different writing styles. |
