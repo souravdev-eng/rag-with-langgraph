@@ -1,6 +1,6 @@
 # AI engineering missions
 
-You’re building an AI assistant for an electronics shop. Start with [a single customer return](01-product-search.ipynb). Later you’ll teach the assistant to search multiple sources, check its evidence and handle a rush of requests. Mission 01 is ready. Missions 02–15 are planned.
+You’re building an AI assistant for an electronics shop. Start with [a single customer return](01-product-search.ipynb). Later you’ll teach the assistant to search multiple sources, check its evidence and handle a rush of requests. Missions 01–02 are ready. Missions 03–15 are planned.
 
 Each mission revisits an AI skill from the course notebooks. You’ll use system design patterns to test a trade-off. For example, saving an answer can make the next reply faster. What happens when the return policy changes?
 
@@ -9,7 +9,7 @@ Each mission revisits an AI skill from the course notebooks. You’ll use system
 | Mission | What you’ll learn | Decision to test |
 |---|---|---|
 | [01 · The missing receipt](01-product-search.ipynb) | Load and clean a guide, split it into chunks and search by meaning using embeddings. | The screen shows one result. Do 60 or 100 characters keep all the return instructions together? |
-| 02 · The price changed overnight | Read catalog rows from a CSV file and keep prices separate from searchable text. | Change one price. Can you show the new price without rebuilding every embedding? |
+| [02 · The price changed overnight](02-catalog-prices.ipynb) | Read catalog rows from a CSV file and keep prices separate from searchable text. | Change one price. Can you show the new price without rebuilding every embedding? |
 | 03 · The stock count vanished | Load JSON stock counts and filter search results by product ID. | Compare checking availability before and after ranking. Can a sold-out item push an available match off the screen? |
 | 04 · The warning got cut off | Repeat a few words between neighboring chunks, called overlap. | Keep a safety warning beside its instruction. How many extra characters did you store? |
 | 05 · The shop sells no bicycles | Compare two embedding models on the same set of questions, including questions the guide cannot answer. | For each model, choose a minimum similarity score. Count useful matches lost and irrelevant ones shown. |

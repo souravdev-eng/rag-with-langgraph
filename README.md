@@ -72,7 +72,7 @@ cd rag-with-langgraph
 uv sync
 ```
 
-The project environment will be created in `.venv`.
+This creates `.venv` and installs the shared [loaders](loaders/) package in editable mode. Select that environment in any notebook to use imports such as `from loaders.tabular import load_csv_documents`. Restart any running kernels after the first install.
 
 ### 2. Configure API keys if needed
 

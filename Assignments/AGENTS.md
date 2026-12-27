@@ -22,6 +22,7 @@ Use [the mission roadmap](README.md) for scope and progression. Create one reque
 - Use plain English. Explain a new term in one sentence when it first appears. Introduce one new idea at a time.
 - Reuse a familiar story while teaching a new technique. Add complexity gradually. For a hard concept, use a small worked example or a handwritten-style diagram.
 - Begin with guided blanks, then short TODOs, then independent decisions. Ask for a prediction, a small change and an explanation in the learner’s own words.
+- Occasionally replace routine coding with a 30–90 second activity. Ask the learner to recall a term before checking a specific section of their notes, investigate one detail on a model card, or predict a result and compare it with the next output. Vary the prompts and keep each tied to the current experiment.
 - When the learner gets stuck, explain the current step and give a hint. Provide a full solution when requested.
 
 ## How to build each session
