@@ -1,6 +1,7 @@
 """CSV row loading and Excel sheet or table loading."""
 
 import csv
+from collections.abc import Iterator
 from pathlib import Path
 
 import pandas as pd
@@ -10,20 +11,23 @@ from unstructured.partition.xlsx import partition_xlsx
 from ._elements import elements_to_documents
 
 
+def load_csv_rows(file_path: str | Path, encoding: str = "utf-8") -> Iterator[dict]:
+    """Yield one dictionary per CSV row with the headers as keys."""
+    with open(file_path, encoding=encoding, newline="") as file:
+        yield from csv.DictReader(file)
+
+
 def load_csv_documents(file_path: str | Path, encoding: str = "utf-8") -> list[Document]:
     """Create one Document per CSV row, preserving column names."""
     documents = []
-    with open(file_path, encoding=encoding, newline="") as file:
-        # DictReader uses the header row as the field names for each record.
-        for row_index, row in enumerate(csv.DictReader(file)):
-            # Keep column names attached to their values for meaningful search text.
-            content = "\n".join(f"{key}: {value}" for key, value in row.items())
-            documents.append(
-                Document(
-                    page_content=content,
-                    metadata={"source": str(file_path), "row": row_index},
-                )
+    for row_index, row in enumerate(load_csv_rows(file_path, encoding)):
+        content = "\n".join(f"{key}: {value}" for key, value in row.items())
+        documents.append(
+            Document(
+                page_content=content,
+                metadata={"source": str(file_path), "row": row_index},
             )
+        )
     return documents
 
 
