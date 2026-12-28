@@ -38,6 +38,7 @@ Follow the sections in order if you are new to RAG. The sections are numbered in
 | [01 · Data ingestion and parsing](01-data-ingestion-and-parsing/) | Documents, metadata, text, PDF, Word, CSV, Excel, JSON, SQL, and Markdown |
 | [02 · Embeddings and vector databases](02-vector-embeddings-and-vector-databases/) | Vectors, distance, cosine similarity, dot products, normalization, Hugging Face, OpenAI, FAISS, and Chroma |
 | [03 · Advanced chunking and preprocessing](03-advanced-chunking-and-preprocessing/) | Fixed-size, recursive, and semantic chunking, overlap, similarity thresholds, and retrieval comparisons |
+| [03.1 · End-to-end RAG](03.1-build-full-rag-flow/) | [Walk through FAISS and Pinecone in a notebook](03.1-build-full-rag-flow/full_rag.ipynb) and compare the retrieved passages and answers |
 
 ### Advanced retrieval
 

@@ -1,0 +1,9 @@
+Opening hours. Maple Library is open from 9 am to 6 pm on weekdays. On Saturdays the library opens at 10 am and closes at 2 pm. It stays closed on Sundays.
+
+Borrowing. Members can borrow up to five books at a time. Each loan lasts 21 days.
+
+Renewals. Members can renew a book once for 14 extra days unless another reader has reserved it.
+
+Study rooms. Members can reserve a study room for up to two hours per day at the front desk.
+
+Printing. Black and white printing costs 5 rupees per page. Colour printing costs 12 rupees per page.

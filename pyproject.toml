@@ -46,3 +46,8 @@ dependencies = [
     "unstructured[xlsx]>=0.18.21",
     "wikipedia>=1.4.0",
 ]
+
+[project.optional-dependencies]
+pinecone = [
+    "pinecone>=11.1,<12",
+]
