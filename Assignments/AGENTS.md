@@ -28,6 +28,7 @@ For Mission 03, a customer needs a two-bedroom move on Saturday. The sales rep s
 
 - Put “What you’ll practise and revise” immediately below each notebook title, before the scenario or setup. List 2–4 concrete skills in plain English. Link each skill to the relevant course notebook when available. Say what the learner can do by the end and include only skills the exercises actually test.
 - Use plain English. Explain a new term in one sentence when it first appears. Introduce one new idea at a time.
+- Before a maths exercise, show a tiny everyday example the learner can work through by hand. Explain what changes, what stays fixed and how to read the printed result. For a Boolean check, ask the exact yes/no question and explain both `True` and `False`.
 - Reuse a familiar story while teaching a new technique. Add complexity gradually. For a hard concept, use a small worked example or a handwritten-style diagram.
 - Begin with guided blanks, then short TODOs, then independent decisions. Ask for a prediction, a small change and an explanation in the learner’s own words.
 - Occasionally replace routine coding with a 30–90 second activity. Ask the learner to recall a term before checking a specific section of their notes, investigate one detail on a model card, or predict a result and compare it with the next output. Vary the prompts and keep each tied to the current experiment.
